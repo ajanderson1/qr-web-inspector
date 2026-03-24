@@ -1,0 +1,16 @@
+.claude/
+.mcp.json
+
+# Build output
+dist/
+node_modules/
+
+# Sensitive data
+docs/tickets_raw.json
+docs/barcode_analysis_2026-03-24.json
+
+# Editor
+.vscode/
+*.swp
+*.swo
+.DS_Store
